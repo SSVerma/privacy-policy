@@ -115,8 +115,9 @@
         <p>
             Cloud backup is disabled by default unless you explicitly authorize it. Vireo requests only Google&rsquo;s hidden
             app-folder permission (<code>https://www.googleapis.com/auth/drive.appdata</code>) so encrypted backup snapshots
-            live in an isolated folder that Vireo alone creates. Vireo never accesses, reads, or modifies your personal Drive files,
-            documents, or photos.
+            live in an isolated folder that Vireo alone creates, plus the basic email scope
+            (<code>https://www.googleapis.com/auth/userinfo.email</code>) solely to display which Google account is linked
+            inside the app. Vireo never accesses, reads, or modifies your personal Drive files, documents, or photos.
         </p>
         <p>
             Vireo&rsquo;s use and transfer to any other app of information received from Google APIs adheres to the
