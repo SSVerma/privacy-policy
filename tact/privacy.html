@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy &mdash; Tact</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #fafafa;
+            --card: #ffffff;
+            --text: #1c1c1e;
+            --muted: #5f6368;
+            --border: #e5e7eb;
+            --accent: #ff5733;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0c0e11;
+                --card: #15181d;
+                --text: #f3f4f6;
+                --muted: #9ca3af;
+                --border: #272b33;
+                --accent: #ff6b4a;
+            }
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            padding: 24px;
+            max-width: 800px;
+            margin: auto;
+            color: var(--text);
+            background-color: var(--bg);
+        }
+        .card {
+            background: var(--card);
+            padding: 32px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+        }
+        h1 { margin-top: 0; font-size: 1.85rem; }
+        h2 { margin-top: 28px; font-size: 1.2rem; }
+        p, li { color: var(--text); }
+        .meta { color: var(--muted); font-size: 0.9rem; }
+        a { color: var(--accent); }
+        footer {
+            margin-top: 36px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 0.875rem;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Privacy Policy for Tact</h1>
+        <p class="meta">Effective date: December 21, 2026 &middot; Package: <code>com.ssverma.tact</code></p>
+        <p>Tact is built to turn spoken thoughts into clean, ready-to-send text while keeping your data private and under your control. This policy explains what data Tact accesses, how it is processed, and how you can manage or delete it.</p>
+
+        <h2>1. Audio &amp; Speech Recognition</h2>
+        <ul>
+            <li>Tact accesses your microphone <strong>only</strong> when you actively tap to dictate (in-app, floating bubble, or Tact Voice Keyboard).</li>
+            <li>Tact does <strong>not</strong> record audio in the background and does <strong>not</strong> store raw voice recordings on your device or upload audio files to Tact servers.</li>
+            <li>Speech-to-text transcription is performed by Android&rsquo;s native Speech Recognition service (preferring on-device recognition when supported by your device and selected language).</li>
+        </ul>
+
+        <h2>2. On-Device Storage</h2>
+        <p>Your dictation history, cleaned transcripts, raw transcripts, personal Dictionary terms, Voice Snippets, and app preferences are stored locally on your device using Android Room and DataStore. Tact does not require an account and does not sync your history to a Tact cloud database.</p>
+
+        <h2>3. On-Device vs. Optional Cloud AI Cleanup</h2>
+        <p>You can choose how Tact cleans and formats your transcripts in <strong>Settings &rarr; Processing Mode</strong>:</p>
+        <ul>
+            <li><strong>On-Device:</strong> Text cleanup runs locally using Gemini Nano (when available on supported devices) or Tact&rsquo;s built-in cleanup engine. No transcript text leaves your phone for cleanup.</li>
+            <li><strong>Hybrid AI / Cloud AI:</strong> When cloud cleanup is used, only the <strong>transcript text</strong> (and optional formatting mode or short Voice Edit instruction) is sent over HTTPS through Tact&rsquo;s Cloudflare Worker proxy to Google&rsquo;s Gemini API to generate cleaned text.</li>
+            <li>Tact&rsquo;s proxy does <strong>not</strong> log, store, or cache your dictation text. Responses include <code>Cache-Control: no-store</code>.</li>
+            <li>Do not dictate passwords, payment card numbers, or other sensitive credentials into cloud-processed modes.</li>
+        </ul>
+
+        <h2>4. Android Permissions &amp; Voice Keyboard</h2>
+        <ul>
+            <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Required to capture speech when you start dictation.</li>
+            <li><strong>Display Over Other Apps (Overlay):</strong> Optional, used solely to show the draggable floating mic bubble above other apps.</li>
+            <li><strong>Voice Keyboard (IME):</strong> Optional native Android input method that inserts cleaned text at your cursor. Tact does <strong>not</strong> use Android Accessibility Services, does <strong>not</strong> read screen content from other apps, and does <strong>not</strong> capture keystrokes in password fields.</li>
+            <li><strong>Notifications:</strong> Optional, used only for active foreground service status when the floating mic bubble is running.</li>
+            <li><strong>Network Access:</strong> Used only for optional cloud cleanup, verifying subscription status, and checking connectivity.</li>
+        </ul>
+
+        <h2>5. Voice Edit (Selected Text)</h2>
+        <p>When you explicitly highlight text in another app and select <strong>Tact Voice Edit</strong> from the system text-selection menu, Tact processes only the text you chose to share with it and applies your requested tone or editing instruction.</p>
+
+        <h2>6. Subscriptions &amp; Google Play Billing</h2>
+        <p>Optional <strong>Tact Pro</strong> subscriptions are processed exclusively by Google Play Billing. Tact never receives, processes, or stores your payment card details.</p>
+
+        <h2>7. Analytics &amp; Advertising</h2>
+        <p>Tact contains zero third-party advertising SDKs, does not sell personal data, and does not track you across apps or websites. Tact&rsquo;s cloud proxy records only minimal non-content operational metrics (status code, model name, latency, and input character count) for reliability and abuse prevention.</p>
+
+        <h2>8. Data Retention &amp; Deletion</h2>
+        <p>You can delete any individual dictation from the Transcript Inspector or delete all local dictation history anytime via <strong>Settings &rarr; Clear dictation history</strong>. Uninstalling Tact removes all locally stored app data.</p>
+
+        <h2>9. Children&rsquo;s Privacy</h2>
+        <p>Tact is not directed to children under 13, and we do not knowingly collect personal information from children.</p>
+
+        <h2>10. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy as Tact evolves. Material changes will be reflected by updating the effective date on this page.</p>
+
+        <h2>11. Contact Us</h2>
+        <p>If you have questions about this Privacy Policy, contact us at: <a href="mailto:ssvermahmh@gmail.com">ssvermahmh@gmail.com</a></p>
+
+        <footer>
+            <p><a href="index.html">Back to Tact Legal</a> &middot; <a href="terms.html">Terms of Service</a></p>
+            <p>&copy; 2026 SS Verma. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

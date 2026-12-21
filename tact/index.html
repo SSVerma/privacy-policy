@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tact &mdash; Legal &amp; Privacy</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #fafafa;
+            --card: #ffffff;
+            --text: #1c1c1e;
+            --muted: #5f6368;
+            --border: #e5e7eb;
+            --accent: #ff5733;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0c0e11;
+                --card: #15181d;
+                --text: #f3f4f6;
+                --muted: #9ca3af;
+                --border: #272b33;
+                --accent: #ff6b4a;
+            }
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            padding: 24px;
+            max-width: 760px;
+            margin: auto;
+            color: var(--text);
+            background-color: var(--bg);
+        }
+        .card {
+            background: var(--card);
+            padding: 32px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+        }
+        h1 { margin-top: 0; font-size: 1.9rem; }
+        .dot { color: var(--accent); }
+        .links { margin-top: 24px; display: grid; gap: 12px; }
+        .link-card {
+            display: block;
+            padding: 16px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            text-decoration: none;
+            color: inherit;
+        }
+        .link-card:hover { border-color: var(--accent); }
+        .link-title { font-weight: 600; font-size: 1.05rem; color: var(--accent); }
+        .link-desc { font-size: 0.92rem; color: var(--muted); margin-top: 4px; }
+        footer {
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            font-size: 0.875rem;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>tact<span class="dot">.</span></h1>
+        <p>Privacy-first voice dictation, smart cleanup, custom snippets, and voice keyboard for Android.</p>
+        <div class="links">
+            <a class="link-card" href="privacy.html">
+                <div class="link-title">Privacy Policy</div>
+                <div class="link-desc">How Tact handles audio, transcripts, on-device storage, permissions, and optional cloud cleanup.</div>
+            </a>
+            <a class="link-card" href="terms.html">
+                <div class="link-title">Terms of Service</div>
+                <div class="link-desc">Usage terms, Tact Pro subscriptions via Google Play, acceptable use, and disclaimers.</div>
+            </a>
+        </div>
+        <footer>
+            <p>Contact: <a href="mailto:ssvermahmh@gmail.com">ssvermahmh@gmail.com</a></p>
+            <p>&copy; 2026 SS Verma. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
